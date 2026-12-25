@@ -1,7 +1,7 @@
 lock_version = 2
-manifest_checksum = "c4c5ff3c2fc2074cc99edf9d2ce0a5997fff7b4040a0c3dd0d36ef5fe10355bc"
-target = "aarch64-apple-darwin"
-generator = "1.1.8"
+manifest_checksum = "2baf9181f3dd44b6b451a4eb041121357fd0edc20b908a08dcc787fd1427dd32"
+target = "x86_64-unknown-linux-gnu"
+generator = "1.2.1"
 
 [root_dependencies]
 "言据" = "言据@1.2.0#9f376cc5bbdb-def74ca3b32fd504"
@@ -16,7 +16,7 @@ source = "git:https://github.com/yanxulang/yanju.git"
 revision = "8d5c206982325ae8ff9a258c87368f308bcd393a"
 checksum = "def74ca3b32fd5040bccce9ecd79fb139ce290a4e65a1def1f8b8deb3ae4732d"
 entry = "src/言据.yx"
-target = "aarch64-apple-darwin"
+target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=1.1.6"
 
 [package.dependencies]
