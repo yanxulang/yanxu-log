@@ -159,7 +159,7 @@ jobs:
           "$yanxu" 包 锁 --离线 .
           if [[ "$RUNNER_OS" == "Windows" ]]; then
             test ! -e vendor
-            "$yanxu" 包 协议 '{"operation":"vendor","path":".","output":"vendor","offline":true}' > "$RUNNER_TEMP/vendor-response.json"
+            "$yanxu" 包 协议 '{"operation":"vendor","path":".","offline":true}' > "$RUNNER_TEMP/vendor-response.json"
             jq -e '.ok == true and (.result.packages | length) == 1' "$RUNNER_TEMP/vendor-response.json"
           fi
           "$yanxu" 编 . -o "$RUNNER_TEMP/yanxu-log.yxb" --release
