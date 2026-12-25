@@ -1,18 +1,18 @@
 # 言录
 
-言录（`yanxu-log`）1.0.0 是面向言序 1.2.1+ 的结构化日志库。它提供六级日志、稳定记录模式、JSON Lines、言据、控制台与轮转文件处理器，并把上下文、脱敏、采样和请求/数据库集成放在同一条受资源预算保护的管线中。
+言录（`yanxu-log`）1.1.0 是面向言序 1.2.1+ 的结构化日志库。它提供六级日志、稳定记录模式、JSON Lines、言据、控制台与轮转文件处理器，并把上下文、脱敏、采样和请求/数据库集成放在同一条受资源预算保护的管线中。
 
 ## 安装
 
 ```sh
-yanbao add log --package 言录 --version "^1.0"
+yanbao add log --package 言录 --version "^1.1"
 ```
 
 等价清单：
 
 ```toml
 [依赖]
-言录 = { git = "https://github.com/yanxulang/yanxu-log.git", 修订 = "v1.0.0", 版 = "^1.0" }
+言录 = { git = "https://github.com/yanxulang/yanxu-log.git", 修订 = "v1.1.0", 版 = "^1.1" }
 ```
 
 言录锁定已发布的言据 1.2 稳定线，用于规范言据记录格式。
