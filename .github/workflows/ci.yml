@@ -21,7 +21,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu-current
-          ref: v1.1.8
+          ref: v1.2.1
       - name: 构建当前稳定言序
         run: cargo build --manifest-path .yanxu-current/Cargo.toml --locked --bin yanxu
       - name: 清单、依赖、权限与文档结构
@@ -37,7 +37,7 @@ jobs:
           version=$(sed -n 's/^版本 = "\([^"]*\)"/\1/p' 言序.toml)
           test -n "$version"
           grep -F "公 定 版本：文 为 「$version」；" src/言录.yx
-          grep -F '言序 = ">=1.1.6"' 言序.toml
+          grep -F '言序 = ">=1.2.1"' 言序.toml
           grep -F '言据 = { git = "https://github.com/yanxulang/yanju.git", 修订 = "v1.2.0", 版 = "^1.2" }' 言序.toml
           grep -F 'version = "1.2.0"' 言序.lock
           grep -F 'revision = "8d5c206982325ae8ff9a258c87368f308bcd393a"' 言序.lock
@@ -111,7 +111,7 @@ jobs:
           fi
 
   compatibility:
-    name: 言序 1.1.6 · ${{ matrix.os }}
+    name: 言序 1.2.1 · ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
@@ -124,7 +124,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu-minimum
-          ref: v1.1.6
+          ref: v1.2.1
       - name: 构建最低言序
         run: cargo build --manifest-path .yanxu-minimum/Cargo.toml --locked --bin yanxu
       - name: 跨平台兼容验证
